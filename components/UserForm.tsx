@@ -14,7 +14,7 @@ export default function UserForm({ onSubmit }: UserFormProps) {
   const [phone, setPhone] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
-
+  console.log(name, phone)
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
